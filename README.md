@@ -12,8 +12,6 @@ First I made an `inngest` folder, containing both the client file and functions 
 
 The entry point, `index`, is modified to start Inngest, sending the client and functionalities to the `serve` function, and to add the test endpoint that sends the hardcoded message every time is used.
 
-It also 
-
 As environment variables, we need:
 
     - PORT: (optional)
