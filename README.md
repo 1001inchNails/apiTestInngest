@@ -10,9 +10,9 @@ In this case it was just a simple Telegram notification each time the endpoint `
 
 First I made an `inngest` folder, containing both the client file and functions folder. The former just creates a client with name/ID and the latter contains the inngest event to send the message to Telegram, which gets the request logic from `utils/telegram` (it uses `axios` as http client).
 
-The entry point, `index`, is modified to start the inngest client and functions, and to add the test endpoint that sends the hardcoded message every time is used.
+The entry point, `index`, is modified to start Inngest, sending the client and functionalities to the `serve` function, and to add the test endpoint that sends the hardcoded message every time is used.
 
-It also starts Inngest, sending the client and functionalities to the `serve` function.
+It also 
 
 As environment variables, we need:
 
